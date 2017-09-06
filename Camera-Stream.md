@@ -2,6 +2,17 @@
 
 Starting with [v1.0.0](https://github.com/tjhorner/node-makerbot-rpc/releases/tag/v1.0.0), you can receive the real time camera stream from the printer.
 
+## Example
+
+```javascript
+printer.on("camera-frame", frame => {
+  printer.endCameraStream()
+  fs.writeFile("frame.jpg", frame)
+})
+
+printer.startCameraStream()
+```
+
 ## Requesting the stream
 
 To start receiving camera data, you must request the printer to start streaming it. You can do this with `startCameraStream()`.
