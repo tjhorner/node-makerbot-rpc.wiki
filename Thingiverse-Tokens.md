@@ -8,8 +8,6 @@ You're probably wondering how to create Thingiverse tokens. Well, before we crea
 
 Your Thingiverse account should now have access to the printer. Now, how do we generate a token?
 
-There are several ways of getting a valid Thingiverse OAuth bearer token, but we'll only go over one for the sake of simplicity.
-
 ## Getting a Thingiverse token
 
 ### The easy way
