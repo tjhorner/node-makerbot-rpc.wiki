@@ -2,6 +2,8 @@ You're probably wondering how to create Thingiverse tokens. Well, before we crea
 
 ## Linking your Thingiverse account to your printer
 
+_Sometime in the future, I will create a tool that eliminates the need for MakerBot Print._
+
 1. Install [MakerBot Print](https://www.makerbot.com/print/)
 2. Sign into your Thingiverse account
 3. Connect your printer through the app
