@@ -14,7 +14,7 @@ Your Thingiverse account should now have access to the printer. Now, how do we g
 
 ### The easy way
 
-I've set up an application to simply fetch a `Bearer` OAuth2 token for you to use, so you don't have to do any work. To get one, simply click [here](https://thingiverse-token.glitch.me) and accept the prompts for authentication. I don't store any tokens on the server or anything like that, but if you don't trust me, you can do it...
+I've set up an application to simply fetch a `Bearer` OAuth2 token for you to use, so you don't have to do any work. To get one, simply click [here](https://thingiverse-token.glitch.me) and accept the prompts for authentication. I don't store any tokens on the server or anything like that, but if you don't trust me, you can [take a look at the source](https://glitch.com/edit/#!/thingiverse-token). Or you can do it...
 
 ### ...the hard way
 
